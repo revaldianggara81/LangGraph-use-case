@@ -1,0 +1,39 @@
+sample_rate: 44100
+wav_dir: temp_wavs
+
+# DB credentials
+username: ADMIN
+connection_string: telkomsel_high
+password: Osc-indonesia123!
+wallet_location: "/home/opc/workspace/OSC-LangGraph-Template/telkomsel/wallet_telkomsel"
+
+
+# DB Schema
+table_name: complaints
+
+# Embedding model name
+# embedding_model: distiluse-base-multilingual-cased-v2
+embedding_model: LazarusNLP/all-indo-e5-small-v4
+
+# STT related
+whisper_variant: medium
+
+app_sender_email: "osctest03@gmail.com"   # sender, change with telkomsel support email
+app_sender_password: "ytgk pgey tclf dgvn" # app password gmail
+
+# chatbot config
+query_request_words:
+  - berapa
+  - total
+  - banyak
+  - pengeluaran
+  - siapa
+  - sebutkan
+  - kapan
+
+# Engines
+ag_model_name: GoToCompany/llama3-8b-cpt-sahabatai-v1-instruct
+ag_endpoint: http://158.178.226.30:8000/v1/chat/completions # VM OSCDevInd
+sql_corrector_endpoint: http://158.178.226.30:8000/v1/completions  # VM OSCDevInd
+sql_model_name: defog/sqlcoder-7b-2
+sql_endpoint: http://138.2.72.135:8001/v1/completions # VM AircraftDetection

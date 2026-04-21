@@ -1,0 +1,47 @@
+[project]
+name = "osc-langgraph-template"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Rizki Ginanjar",email = "rizki.ginanjar@oracle.com"}
+]
+readme = "README.md"
+requires-python = "3.11.11"
+dependencies = [
+    "pytube (>=15.0.0,<16.0.0)",
+    "openai-whisper (>=20240930,<20240931)",
+    "transformers (==4.48.3)",
+    "torchaudio (>=2.6.0,<3.0.0)",
+    "tts (>=0.22.0,<0.23.0)",
+    "langgraph (>=0.3.25,<0.4.0)",
+    "jupyterlab (>=4.4.0,<5.0.0)",
+    "ipywidgets (>=8.1.5,<9.0.0)",
+    "gpustat (>=1.1.1,<2.0.0)",
+    "accelerate (>=1.6.0,<2.0.0)",
+    "yt-dlp (>=2025.3.31,<2026.0.0)",
+    "openai (>=1.70.0,<2.0.0)",
+    "python-lsp-server (>=1.12.2,<2.0.0)",
+    "python-dotenv (>=1.1.0,<2.0.0)",
+    "ffmpeg (>=1.4,<2.0)",
+    "sentencepiece (>=0.2.0,<0.3.0)",
+    "datasets (>=3.5.0,<4.0.0)",
+    "oracledb (>=3.1.0,<4.0.0)",
+    "sentence-transformers (>=4.1.0,<5.0.0)",
+    "python-language-server (>=0.36.2,<0.37.0)",
+    "pycodestyle (>=2.13.0,<3.0.0)",
+    "mccabe (>=0.7.0,<0.8.0)",
+    "pyflakes (>=3.3.2,<4.0.0)",
+    "pydocstyle (>=6.3.0,<7.0.0)",
+    "pylint (>=3.3.6,<4.0.0)",
+    "rope (>=1.13.0,<2.0.0)",
+    "yapf (>=0.43.0,<0.44.0)",
+    "gradio (>=5.25.2,<6.0.0)",
+    "sounddevice (>=0.5.1,<0.6.0)",
+    "pyaudio (>=0.2.14,<0.3.0)",
+    "pyyaml (>=6.0.2,<7.0.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
